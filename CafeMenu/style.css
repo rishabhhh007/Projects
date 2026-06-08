@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+    padding:40px;
+}
+
+.menu-card{
+    width:1000px;
+    min-height:800px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.75)
+    ),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.35);
+
+    overflow:hidden;
+}
+
+/* TOP SECTION */
+
+.hero{
+    text-align:center;
+    padding-top:70px;
+}
+
+.cafe-name{
+    font-family:'Playfair Display', serif;
+    font-size:5rem;
+    letter-spacing:10px;
+    color:#f5c27b;
+    text-shadow:0 0 20px rgba(245,194,123,.4);
+}
+
+.tagline{
+    margin-top:12px;
+    font-family:'Poppins', sans-serif;
+    letter-spacing:4px;
+    color:#e8e8e8;
+    font-size:1rem;
+}
+
+/* 200px GAP */
+
+.menu-section{
+    margin-top:200px;
+
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+
+    padding:0 60px 60px;
+}
+
+.column{
+    flex:1;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(8px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+    padding:25px;
+}
+
+.center-column{
+    flex:1.2;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+
+    font-family:'Playfair Display', serif;
+    color:#f5c27b;
+    font-size:2rem;
+
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    width:70px;
+    height:2px;
+
+    background:#f5c27b;
+
+    position:absolute;
+    bottom:-10px;
+    left:50%;
+
+    transform:translateX(-50%);
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:14px 0;
+
+    font-family:'Poppins', sans-serif;
+
+    border-bottom:1px dashed rgba(255,255,255,.25);
+
+    transition:.3s;
+}
+
+.item:hover{
+    transform:translateX(8px);
+}
+
+.item span:first-child{
+    color:#f3f3f3;
+}
+
+.item span:last-child{
+    color:#f5c27b;
+    font-weight:600;
+    font-size:1.05rem;
+}
+
+@media(max-width:900px){
+
+    .menu-card{
+        width:95%;
+        min-height:auto;
+    }
+
+    .menu-section{
+        flex-direction:column;
+        margin-top:120px;
+    }
+
+    .cafe-name{
+        font-size:3rem;
+    }
+}
